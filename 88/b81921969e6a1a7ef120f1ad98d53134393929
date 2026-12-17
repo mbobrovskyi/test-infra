@@ -1,0 +1,19 @@
+config/jobs/kubernetes-sigs/kueue-addons/kueue-addons-presubmits-main.yaml
+  s_0027df92d602ea::t_63ccfd7c12f503 142
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "88b81921969e6a1a7ef120f1ad98d53134393929",
+  "prompts": {},
+  "sessions": {
+    "s_0027df92d602ea": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "f25bb7a3-a113-4629-a6d8-1ccdb17df99e",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Mykhailo Bobrovskyi <mikhail.bobrovsky@gmail.com>"
+    }
+  }
+}
