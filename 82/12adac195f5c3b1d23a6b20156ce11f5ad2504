@@ -1,0 +1,21 @@
+config/jobs/kubernetes-sigs/kueue/kueue-periodics-main.yaml
+  s_b3feb1aea9573e::t_a8c4ae1d4b6db0 1204-1395
+config/jobs/kubernetes-sigs/kueue/kueue-presubmits-main.yaml
+  s_b3feb1aea9573e::t_8a59d4918f6b1d 614-655,740-781,866-907,975-1016
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "8212adac195f5c3b1d23a6b20156ce11f5ad2504",
+  "prompts": {},
+  "sessions": {
+    "s_b3feb1aea9573e": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "b42b2839-611c-49b4-b318-6c9ff13d5850",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Mykhailo Bobrovskyi <mikhail.bobrovsky@gmail.com>"
+    }
+  }
+}
