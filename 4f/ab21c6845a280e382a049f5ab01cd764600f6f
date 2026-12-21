@@ -1,0 +1,14 @@
+config/prow/plugins/kubernetes-sigs/kueue/kueue_pluginconfig.yaml
+  h_47cee5fa694435 3-4
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "4fab21c6845a280e382a049f5ab01cd764600f6f",
+  "prompts": {},
+  "humans": {
+    "h_47cee5fa694435": {
+      "author": "Mykhailo Bobrovskyi <mikhail.bobrovsky@gmail.com>"
+    }
+  }
+}

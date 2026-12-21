@@ -1,0 +1,19 @@
+config/prow/config.yaml
+  s_8981557710508a::t_f2ffa938ca4ad3 978
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "a87bf5be038a5cbbcbf5a46b24a155e1be28b806",
+  "prompts": {},
+  "sessions": {
+    "s_8981557710508a": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "6cafbb48-3967-43b8-9da7-d177fa5ffbdf",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Mykhailo Bobrovskyi <mikhail.bobrovsky@gmail.com>"
+    }
+  }
+}
